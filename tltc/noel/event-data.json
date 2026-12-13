@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "text": {},
+  "values": {
+    "price": "400",
+    "lo": "5",
+    "hi": "9",
+    "goal": "5000",
+    "rate": "1666",
+    "item": "800"
+  },
+  "pool": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "checks": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "notes": "",
+  "rewards": []
+}
